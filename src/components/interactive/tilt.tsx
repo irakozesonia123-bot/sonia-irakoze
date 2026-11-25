@@ -8,7 +8,7 @@ import { useRef, type ReactNode } from "react";
  */
 export function Tilt({ children, className = "" }: { children: ReactNode; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const ok = () => typeof window !== "undefined" && matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches;
+  const ok = () => typeof window !== "undefined" && matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches && !document.documentElement.hasAttribute("data-motion");
   const move = (e: React.PointerEvent) => {
     const el = ref.current;
     if (!el || !ok()) return;

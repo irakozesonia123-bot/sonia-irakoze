@@ -9,7 +9,7 @@ export function EnvelopeLink({ email }: { email: string }) {
     <div>
       <a
         href={`mailto:${email}`}
-        className="envelope group inline-flex items-center gap-5 rounded-[1.75rem] bg-surface py-4 pl-5 pr-7 shadow-[0_18px_40px_-26px_rgb(60_20_60/0.5)] ring-1 ring-line transition-colors hover:ring-berry focus-visible:ring-berry"
+        className="envelope group inline-flex max-w-full flex-wrap items-center gap-x-5 gap-y-2 rounded-[1.75rem] bg-surface py-4 pl-5 pr-7 shadow-[0_18px_40px_-26px_rgb(60_20_60/0.5)] ring-1 ring-line transition-colors hover:ring-berry focus-visible:ring-berry"
       >
         <svg viewBox="0 0 84 64" className="h-16 w-[5.25rem] flex-none overflow-visible" aria-hidden>
           <rect x="2" y="14" width="80" height="48" rx="6" fill="var(--rose-soft)" stroke="var(--rose)" strokeWidth="1.5" />
@@ -25,7 +25,7 @@ export function EnvelopeLink({ email }: { email: string }) {
           <path d="M2 60 L34 36 M82 60 L50 36" stroke="var(--rose)" strokeWidth="1.5" strokeLinecap="round" />
           <path d="M2 58 Q2 62 6 62 L78 62 Q82 62 82 58 L82 22 L42 48 L2 22Z" fill="var(--rose-soft)" stroke="var(--rose)" strokeWidth="1.5" strokeLinejoin="round" />
         </svg>
-        <span>
+        <span className="min-w-0">
           <span className="block font-display text-[1.6rem] font-semibold leading-tight text-ink group-hover:text-berry">Send me a hello</span>
           <span className="mt-0.5 block text-[0.95rem] text-ink-2">Opens your email app</span>
         </span>

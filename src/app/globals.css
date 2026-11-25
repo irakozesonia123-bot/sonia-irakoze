@@ -252,7 +252,7 @@ html[data-intro] .intro {
    The input's own outline is replaced by it (this rule is unlayered so it beats the global ring). */
 .cmdk-input:focus, .cmdk-input:focus-visible { outline: none; }
 .cmdk-field:focus-within { box-shadow: 0 0 0 2px var(--berry); background: var(--surface); }
-.cmdk { max-height: min(calc(var(--vvh, 100dvh) - 24px), 640px); }
+.cmdk { max-height: min(calc(var(--vvh, 100dvh) - 24px), 640px); max-width: calc(100vw - 24px); }
 .cmdk-list { max-height: 52vh; }
 @media (max-width: 639px) { .cmdk-list { max-height: none; flex: 1 1 auto; } }
 
@@ -263,9 +263,156 @@ html[data-intro] .intro {
   background-position: 0 1.6rem;
 }
 
+/* ═════════ Accessibility preferences ═════════
+   Set as attributes on <html> by the head script (before first paint) and by the
+   Accessibility panel. Every rule here is unlayered so it wins over Tailwind utilities. */
+
+/* Text size: scales the root size, so every rem-based size, gap and container grows with it
+   and text reflows rather than overflowing. Percentages keep the visitor's own browser
+   font-size setting as the base, and browser zoom still works on top. */
+html[data-text="125"] { font-size: 125%; }
+html[data-text="150"] { font-size: 150%; }
+html[data-text="175"] { font-size: 175%; }
+html[data-text="200"] { font-size: 200%; }
+/* With large text the desktop navigation no longer fits beside the name, so the menu button
+   takes over at every width. */
+html:is([data-text="150"], [data-text="175"], [data-text="200"]) .nav-desktop,
+html:is([data-text="150"], [data-text="175"], [data-text="200"]) .resume-desktop { display: none; }
+html:is([data-text="150"], [data-text="175"], [data-text="200"]) .menu-toggle { display: grid; }
+html:is([data-text="150"], [data-text="175"], [data-text="200"]) #site-menu { display: block; }
+html[data-text] { scroll-padding-top: 120px; } /* the header stays near 64-90px at any text size */
+/* Long single words (a heading word, a web address, a large figure) may not fit a narrow
+   column once text is enlarged; let them hyphenate or wrap rather than run off screen. */
+html[data-text] :is(h1, h2, h3, h4, p, li, dt, dd, a, span, figcaption, blockquote, button) { overflow-wrap: anywhere; hyphens: auto; }
+/* Designed covers hold their title in a fixed-ratio plate; with larger text the plate grows
+   to fit instead of cutting the title off. overflow: clip still trims the decorations but,
+   unlike hidden, does not stop the plate growing. */
+html[data-text] .cover-plate { overflow: clip; }
+/* Recognition thumbnails sit above the text once a side-by-side column would be too narrow. */
+@media (max-width: 1279px) {
+  html:is([data-text="150"], [data-text="175"], [data-text="200"]) .recog-item { grid-template-columns: minmax(0, 1fr); }
+  html:is([data-text="150"], [data-text="175"], [data-text="200"]) .recog-item > :first-child:not(:only-child) { max-width: 9rem; }
+}
+/* On phones, very large page and section headings are capped relative to the screen width so
+   single words such as a project name are not split; they still grow beyond the default size. */
+@media (max-width: 639px) {
+  html:is([data-text="150"], [data-text="175"], [data-text="200"]) main h1 { font-size: min(2.7rem, 12.5vw); }
+  html:is([data-text="150"], [data-text="175"], [data-text="200"]) main h2[id$="-title"] { font-size: min(2.1rem, 10vw); }
+}
+/* Short labels that must never split inside a word (the name in the header, panel title). */
+html[data-text] .keep-words { overflow-wrap: normal; hyphens: none; }
+@media (max-width: 639px) {
+  html[data-text] .brand-name { font-size: min(1em, 6.6vw); }
+}
+/* Header icon buttons keep a fixed 40px target; the name beside them wraps instead. */
+
+/* High contrast: deliberate tokens, no filters, photographs untouched. */
+html[data-contrast] {
+  --bg: #fff7f9;
+  --surface: #ffffff;
+  --surface-2: #fbe8ee;
+  --ink: #14061a;
+  --ink-2: #1f0f25;
+  --ink-3: #311c37;
+  --line: #9b6a80;
+  --line-strong: #7a4862;
+  --berry: #6a0a37;
+  --berry-strong: #4f0628;
+  --rose: #a52a55;
+  --rose-ink: #6f0f2e;
+  --rose-soft: #fadbe4;
+  --lav: #eee8fc;
+  --lav-ink: #36237a;
+  --sky: #e2effa;
+  --sky-ink: #12395c;
+}
+html[data-contrast][data-theme="dark"] {
+  --bg: #03061a;
+  --surface: #070c27;
+  --surface-2: #0d1437;
+  --ink: #ffffff;
+  --ink-2: #f7f5ff;
+  --ink-3: #e8e5f8;
+  --line: #6c74b4;
+  --line-strong: #a3aadb;
+  --berry: #ffd3e6;
+  --berry-strong: #ffe6f1;
+  --rose: #ffb8d0;
+  --rose-ink: #ffd4e2;
+  --rose-soft: #24173f;
+  --lav: #151946;
+  --lav-ink: #e0d7ff;
+  --sky: #0c2042;
+  --sky-ink: #d2f0ff;
+}
+html[data-contrast][data-theme="dark"] body { background: var(--bg); }
+/* Ruled-paper lines run behind text, so they stay faint in high contrast. */
+html[data-contrast] .paper { --line: var(--surface-2); }
+html[data-contrast] :focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; box-shadow: 0 0 0 6px var(--bg); }
+html[data-contrast] .ulink { text-decoration-color: currentColor; }
+html[data-contrast] ::selection { background: var(--ink); color: var(--bg); }
+
+/* Reading mode: one plain sans-serif for headings and text, more space between lines,
+   words and paragraphs, no decorative italics, comfortable line lengths. Sizes, weights
+   and colors are unchanged, so the hierarchy stays the same. */
+html[data-reading] main, html[data-reading] footer { line-height: 1.85; word-spacing: 0.06em; letter-spacing: 0.012em; }
+html[data-reading] :is(h1, h2, h3, h4, .font-display) { font-family: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; }
+html[data-reading] :is(h1, h2, h3, h4) { line-height: 1.3; }
+html[data-reading] .script, html[data-reading] .italic { font-style: normal; font-family: inherit; }
+html[data-reading] .label { font-family: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.06em; font-size: 0.8rem; }
+html[data-reading] main :is(p, li, dd, blockquote) { max-width: 70ch; text-align: start; hyphens: manual; }
+html[data-reading] main p + p { margin-top: 1.1em; }
+html[data-reading] main :is(ul, ol) > li + li { margin-top: 0.35em; }
+
+/* Accessibility panel */
+.a11y-panel {
+  position: fixed;
+  inset: auto;
+  top: calc(env(safe-area-inset-top) + 72px);
+  right: max(12px, calc((100vw - 1152px) / 2 + 16px));
+  margin: 0;
+  width: min(24rem, calc(100vw - 24px));
+  max-height: calc(var(--vvh, 100dvh) - env(safe-area-inset-top) - 84px);
+  max-width: none; /* the browser default is in em, which shrinks the panel as text grows */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+@media (max-width: 639px) {
+  .a11y-panel { right: 12px; left: 12px; width: auto; top: calc(env(safe-area-inset-top) + 12px); max-height: calc(var(--vvh, 100dvh) - env(safe-area-inset-top) - 24px); }
+}
+.a11y-tip { opacity: 0; transform: translateY(-2px); transition: opacity 0.15s, transform 0.15s; }
+.a11y-opener:is(:hover, :focus-visible) + .a11y-tip:not([data-hidden]) { opacity: 1; transform: none; }
+.switch-track { position: relative; display: inline-block; flex: none; width: 46px; height: 26px; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--line-strong); transition: background 0.2s; }
+.switch-thumb { position: absolute; top: 4px; left: 4px; width: 18px; height: 18px; border-radius: 999px; background: var(--ink-3); transition: transform 0.2s; }
+[aria-checked="true"] .switch-track { background: var(--berry); box-shadow: none; }
+[aria-checked="true"] .switch-thumb { transform: translateX(20px); background: var(--surface); }
+
+/* Browser forced colors (Windows contrast themes): let the system palette win, but keep
+   switches, focus and borders visible. */
+@media (forced-colors: active) {
+  .switch-track { forced-color-adjust: none; background: Canvas; box-shadow: inset 0 0 0 2px CanvasText; }
+  .switch-thumb { forced-color-adjust: none; background: CanvasText; }
+  [aria-checked="true"] .switch-track { background: Highlight; box-shadow: inset 0 0 0 2px Highlight; }
+  [aria-checked="true"] .switch-thumb { background: HighlightText; }
+  :focus-visible { outline: 3px solid Highlight; }
+  .a11y-panel, .cmdk { border: 2px solid CanvasText; }
+  .a11y-panel button { border: 1px solid ButtonText; }
+  .a11y-panel button[aria-disabled="true"] { border-color: GrayText; color: GrayText; }
+}
+
+/* Reduced motion: the operating-system setting, or the site's own switch. The site switch
+   can only add a reduction, never remove one the system asked for. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   html[data-intro] .intro { display: none; }
   .sway { animation: none; }
-  *, *::before, *::after { animation-duration: 0.001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  .tilt { transform: none !important; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+}
+html[data-motion="reduce"] { scroll-behavior: auto; }
+html[data-motion="reduce"][data-intro] .intro { display: none; }
+html[data-motion="reduce"] .sway { animation: none; }
+html[data-motion="reduce"] .tilt { transform: none !important; }
+html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after {
+  animation-duration: 0.001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important;
 }

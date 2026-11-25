@@ -46,6 +46,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
         id: "a-theme", label: "Toggle light / dark theme", group: "Settings", icon: "theme", keepOpen: true, keywords: "dark light mode",
         run: () => { const r = document.documentElement; const t = r.getAttribute("data-theme") === "dark" ? "light" : "dark"; r.setAttribute("data-theme", t); try { localStorage.setItem("theme", t); } catch {} },
       },
+      { id: "a-a11y", label: "Accessibility preferences", group: "Settings", icon: "theme", keywords: "text size larger font contrast reading mode dyslexia motion animation", run: () => setTimeout(() => window.dispatchEvent(new Event("open-a11y")), 0) },
       // Easter egg: only appears when you search for it.
       { id: "x-row", label: "Hold the stroke rate", group: "Off the clock", icon: "spark", secret: true, keepOpen: true, keywords: "row rowing stroke oar erg crew", run: () => setNote("Catch, drive, finish, recover. Steady at 24, then back to work.") },
     ];
@@ -137,7 +138,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
       onClick={(e) => e.target === dialog.current && dismiss()}
       aria-label="Search"
       onKeyDown={onDialogKeyDown}
-      className="cmdk m-auto mt-3 w-[min(580px,calc(100vw-24px))] flex-col overflow-hidden rounded-2xl border border-line-strong bg-surface p-0 text-ink shadow-2xl open:flex backdrop:bg-black/50 backdrop:backdrop-blur-[2px] sm:mt-[10vh]"
+      className="cmdk m-auto mt-3 w-[min(36rem,calc(100vw-24px))] flex-col overflow-hidden rounded-2xl border border-line-strong bg-surface p-0 text-ink shadow-2xl open:flex backdrop:bg-black/50 backdrop:backdrop-blur-[2px] sm:mt-[10vh]"
     >
       <div className="flex items-center gap-2 border-b border-line p-3">
         <div className="cmdk-field flex h-12 min-w-0 flex-1 items-center gap-2.5 rounded-xl bg-surface-2/60 px-3.5 ring-1 ring-line">

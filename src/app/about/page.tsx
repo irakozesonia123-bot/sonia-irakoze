@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { OnThisPage, PageHeader, Section } from "@/components/section";
 import { Fig, showSlots, willRender } from "@/components/figure";
 import { events, places, recognition, story, values } from "@/content/about";
@@ -66,7 +66,7 @@ export default function AboutPage() {
           {recog.map((r) => {
             const thumb = willRender(r.figure);
             return (
-              <li key={r.id} className={`grid items-start gap-5 ${thumb ? "grid-cols-[7rem_minmax(0,1fr)] sm:grid-cols-[9rem_minmax(0,1fr)]" : "grid-cols-[minmax(0,1fr)]"}`}>
+              <li key={r.id} className={`recog-item grid items-start gap-5 ${thumb ? "grid-cols-[7rem_minmax(0,1fr)] sm:grid-cols-[9rem_minmax(0,1fr)]" : "grid-cols-[minmax(0,1fr)]"}`}>
                 {thumb && <Fig fig={r.figure} aspect="aspect-square" sizes="144px" showCaption={false} />}
                 <div>
                   <p className="label">{r.year}{r.year ? " · " : ""}{r.issuer}</p>

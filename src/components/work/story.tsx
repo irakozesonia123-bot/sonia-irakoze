@@ -182,7 +182,7 @@ export function Story({ blocks }: { blocks: StoryBlock[] }) {
             return (
               <details key={i} className="group border-y border-line">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-display text-xl font-bold [&::-webkit-details-marker]:hidden">
-                  {b.title}
+                  <span className="min-w-0">{b.title}</span>
                   <ChevronDown className="h-5 w-5 flex-none text-ink-3 transition-transform group-open:rotate-180" aria-hidden />
                 </summary>
                 <div className="pb-6">

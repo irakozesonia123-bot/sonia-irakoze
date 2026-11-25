@@ -8,7 +8,7 @@ import { Tilt } from "../interactive/tilt";
 /** Clean typographic stand-in when a project has no image yet. */
 export function CoverPlate({ p, aspect }: { p: Project; aspect: string }) {
   return (
-    <div className={`${aspect} relative flex flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br from-lav to-sky p-5`}>
+    <div className={`${aspect} cover-plate relative flex flex-col justify-between gap-3 overflow-hidden rounded-2xl bg-gradient-to-br from-lav to-sky p-5`}>
       <Flower className="h-8 w-8 text-rose" />
       <Feather className="absolute -right-2 -top-3 h-28 w-14 rotate-[24deg] text-lav-ink/60" />
       <div>

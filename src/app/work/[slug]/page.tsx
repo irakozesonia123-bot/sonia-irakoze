@@ -85,7 +85,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
             {p.facts.map((f) => (
               <div key={f.label}>
                 <dt className="sr-only">{f.label}</dt>
-                <dd className="font-display text-[2.2rem] font-semibold leading-none tracking-tight text-berry">{f.value}</dd>
+                <dd className="font-display text-[2.2rem] font-semibold leading-none tracking-tight text-berry [overflow-wrap:anywhere]">{f.value}</dd>
                 <dd className="mt-2 text-[0.95rem] leading-snug text-ink-2">{f.label}</dd>
               </div>
             ))}

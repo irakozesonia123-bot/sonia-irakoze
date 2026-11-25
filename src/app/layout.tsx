@@ -45,9 +45,11 @@ export const viewport: Viewport = {
 };
 
 // Runs before first paint: a saved theme wins; otherwise every first visit is light.
+// Saved accessibility preferences (text size, contrast, reading mode, motion) apply here too,
+// so pages never flash at the default settings.
 // Then decides on the welcome animation: home page only, once per browser session, never
 // with reduced motion. Direct links to other pages never see it.
-const themeScript = `(function(){var d=document.documentElement;try{var t=localStorage.getItem("theme");d.setAttribute("data-theme",t==="dark"?"dark":"light")}catch(e){}try{if(location.pathname==="/"&&!sessionStorage.getItem("intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){sessionStorage.setItem("intro","1");d.setAttribute("data-intro","");setTimeout(function(){d.removeAttribute("data-intro")},1600)}}catch(e){}})()`;
+const themeScript = `(function(){var d=document.documentElement;try{var t=localStorage.getItem("theme");d.setAttribute("data-theme",t==="dark"?"dark":"light")}catch(e){}try{var a=JSON.parse(localStorage.getItem("a11y")||"{}")||{};if([125,150,175,200].indexOf(a.text)>-1)d.setAttribute("data-text",String(a.text));if(a.contrast===true)d.setAttribute("data-contrast","");if(a.reading===true)d.setAttribute("data-reading","");if(a.motion===true)d.setAttribute("data-motion","reduce")}catch(e){}try{if(location.pathname==="/"&&!sessionStorage.getItem("intro")&&!d.hasAttribute("data-motion")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){sessionStorage.setItem("intro","1");d.setAttribute("data-intro","");setTimeout(function(){d.removeAttribute("data-intro")},1600)}}catch(e){}})()`;
 
 const jsonLd = {
   "@context": "https://schema.org",
