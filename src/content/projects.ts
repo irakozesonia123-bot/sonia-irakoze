@@ -15,8 +15,8 @@ export const projects: Project[] = [
   {
     slug: "saquasolve-rwanda",
     title: "SAquaSolve Rwanda",
-    kind: "A Rwandan nonprofit I founded that is developing a solar-powered community water system for the communities around Lake Mirayi in Gashora.",
-    blurb: "I grew my 2023 community project into an organization with a board, a grant, an engineering concept, and a youth program.",
+    kind: "A water initiative I founded to develop a modular, solar-powered surface-water utility for communities around Lake Mirayi in Gashora, Rwanda.",
+    blurb: "I grew a 2023 community project into a funded first phase, a 32-page pre-feasibility study, and an integrated water-utility concept, from intake to tap.",
     outcome: "Won a competitive $10,000 Davis Projects for Peace grant and ran workshops with 53 community members and leaders",
     dates: "2023 – present",
     sort: 2026.08,
@@ -24,15 +24,15 @@ export const projects: Project[] = [
     visibility: "public",
     role: "Founder; elected President & Legal Representative (August 2026)",
     team: "Nine founding members, including Technical Lead and Local Coordinator Nadine Uwizeyimana, a water and sanitation engineer and the Water and Wastewater Systems Manager at RICA, and a workshop team in Gashora",
-    status: "Infrastructure development and engineering planning",
+    status: "Engineering planning; not yet built",
     filters: ["Engineering", "Ventures & Community"],
     area: "Water infrastructure · Nonprofit leadership",
-    tools: ["Organizational leadership", "Grant writing", "Budgeting", "Systems design", "Solar pumping", "Water treatment", "Community engagement"],
+    tools: ["Systems concept design", "Pre-feasibility study", "Solar pumping (concept)", "Water treatment (concept)", "Grant writing", "Stakeholder engagement"],
     facts: [
       { value: "$10,000", label: "Projects for Peace grant, won competitively" },
       { value: "53", label: "workshop participants, community members and leaders" },
-      { value: "4", label: "student Youth Ambassadors, in addition to the 53" },
-      { value: "$145,000", label: "2026–27 planning budget" },
+      { value: "32", label: "page technical concept and pre-feasibility study" },
+      { value: "US$147,500", label: "current funding target" },
     ],
     cover: { src: "/images/sq-ws-hall-wide.jpg", alt: "A full community hall at Gashora Girls Academy during the SAquaSolve water, sanitation, and hygiene workshops", tag: "Fieldwork", pos: "50% 55%" },
     links: [
@@ -42,41 +42,47 @@ export const projects: Project[] = [
     story: [
       {
         type: "text",
-        title: "Why Lake Mirayi",
+        title: "The problem: nearby water is not safe water",
         body: [
           "I spent three years as a boarding student at Gashora Girls Academy, beside Lake Mirayi. Many nearby residents collect water from the lake even though it carries parasites and bacteria. Having water nearby is not the same as having safe water.",
-          "In 2023, my TechGirls Community Action Project brought water-education workshops to this community. Education mattered, but it could not make the lake safe to drink. SAquaSolve is how I am working on the part that education alone cannot solve.",
+          "In 2023, my TechGirls Community Action Project brought water-education workshops to this community. Education mattered, but it could not make the lake safe to drink. SAquaSolve is my attempt at the engineering problem that education alone cannot solve.",
         ],
         figure: { src: "/images/sq-lake-mirayi.jpg", alt: "Lake Mirayi with reeds in the foreground", caption: "Lake Mirayi, the candidate water source. Photo by Nadine Uwizeyimana.", tag: "Fieldwork" },
       },
       {
         type: "text",
-        title: "Building the organization",
+        title: "Funding the first phase",
         body: [
-          "On 20 August 2026, SAquaSolve’s nine founding members held a general assembly in Kigali to establish the organization. They elected me President and Legal Representative, which makes me responsible for its strategy, governance, budget, and official relationships.",
-          "I lead fundraising: proposals, budgets, and conversations with Rotary clubs, government representatives, and water-sector organizations. Our 2026–27 action plan carries a $145,000 planning budget, which is the amount we are now raising toward.",
-        ],
-        figure: { src: "/images/saquasolve/founding-assembly.jpg", alt: "SAquaSolve Rwanda founding members at the general assembly in Kigali", caption: "Founding general assembly, Kigali, 20 August 2026.", tag: "Event", want: "Group photo from the founding general assembly (20 Aug 2026). Avoid showing any personal ID documents." },
-      },
-      {
-        type: "text",
-        title: "Winning the grant",
-        body: [
-          "I wrote the proposal “AquaSolve Rwanda: Solar-Powered Filtration for Peace” and was one of two University of Rochester students funded by Davis Projects for Peace in 2026. The $10,000 grant funded the first phase: community workshops, a field assessment, and the testing work that will set the engineering design.",
+          "I wrote the proposal “AquaSolve Rwanda: Solar-Powered Filtration for Peace” and was one of two University of Rochester students funded by Davis Projects for Peace in 2026. The $10,000 grant paid for the first phase: community workshops, a field assessment, and the testing that will set the engineering design.",
         ],
         figure: { src: "/images/projects-for-peace-grantee.jpg", alt: "Projects for Peace 2026 grantee announcement graphic with Sonia’s portrait", caption: "University of Rochester announcement, spring 2026.", tag: "Award", fit: "contain" },
         figureSide: "left",
       },
       {
         type: "compare",
-        title: "From a kiosk to a complete water system",
-        intro: "My proposal described one or two solar-powered filtration kiosks. I then led a 32-page technical concept and pre-feasibility report and took it to an informal review with practicing hydraulic, water-quality, and environmental engineers. Their questions changed the design: a kiosk alone is not a water service. Safe water that lasts needs intake, treatment, storage, distribution, monitoring, and trained local operators.",
+        title: "From a kiosk to a modular water utility",
+        intro: "My proposal described one or two solar-powered filtration kiosks. I then directed a 32-page technical concept and pre-feasibility study and discussed it with practicing hydraulic, water-quality, and environmental engineers. Their questions changed the scope: a kiosk alone is not a water service. A service that lasts needs intake, pumping and conveyance, treatment, storage, distribution, monitoring, and trained local operators.",
         before: { src: "/images/sq-concept-early.jpg", alt: "Earlier concept sketch: intake pumping station, pipeline, containerized treatment plant, tank, and one water kiosk", label: "Earlier concept: supply to one kiosk", tag: "Concept", fit: "contain" },
         after: { src: "/images/sq-concept-current.jpg", alt: "Current preliminary concept: solar-powered intake, raw-water pipeline, containerized treatment, treated-water storage, and distribution to several access points", label: "Current concept: one hub, many access points", tag: "Concept", fit: "contain" },
       },
       {
+        type: "steps",
+        title: "The engineering questions, in order",
+        intro: "I have investigated these questions or discussed them with engineers, including staff from CDOT Region 1 Hydraulics. None of them is a finished calculation or design yet. Each answer depends on the one before it.",
+        steps: [
+          { label: "1 · Source water", title: "What is in the lake, and how does it change?", body: "Our first Lake Mirayi sample, tested by RICA with results in November 2026, confirmed the water needs treatment before anyone drinks it. One sample cannot set a treatment design, so seasonal testing comes next." },
+          { label: "2 · Demand", title: "How much water, for how many people, and when?", body: "Demand drives everything downstream: storage volume, pump size, pipe diameters, and treatment capacity. It still has to be measured, including the morning and evening collection peaks." },
+          { label: "3 · Intake & abstraction", title: "Where can an intake sit in a shallow lake?", body: "A CDOT hydraulics engineer asked what drawing from a shallow lake does to that lake over a season and over ten years. That question is now part of our environmental screening, along with water rights and competing uses." },
+          { label: "4 · Pumping & conveyance", title: "What does it take to size the pump?", body: "First the inputs: elevation difference from lake to treatment, pipe length and material, target flow rate, and the resulting total dynamic head, found by summing head losses section by section. The site survey will collect these measurements." },
+          { label: "5 · Hydraulic failure modes", title: "How can the pump fail?", body: "After reading the report, the same engineer pointed out that siphoning and backwater effects can make a pump fail. The report had not accounted for either, so pump selection and layout must now address both." },
+          { label: "6 · Treatment & storage", title: "Which treatment barriers, and how much storage?", body: "The plan is multiple barriers ending in disinfection, chosen from lab results. Pumping slowly through the solar day into storage lets the tank, not the pump, absorb peak demand." },
+          { label: "7 · Distribution", title: "How do people actually reach the water?", body: "Hygienic multi-tap access points, sited by walking distance, shade, seating, and whether paths and access roads are usable year-round." },
+          { label: "8 · Operation & maintenance", title: "Who keeps it running?", body: "Plan for failure: a pump fault, a leak, a stuck valve, a missed service. Build in redundancy so one filter can be cleaned while the system runs. A system local operators can repair beats a more efficient one they cannot." },
+        ],
+      },
+      {
         type: "details",
-        title: "The reference system, in more detail",
+        title: "The preliminary reference system",
         intro: "Each component exists as proven, commercially available equipment, so the engineering task is careful selection and integration for this site.",
         items: [
           { label: "Intake", detail: "Screened lake intake at a location set by the field assessment" },
@@ -85,14 +91,27 @@ export const projects: Project[] = [
           { label: "Storage", detail: "Protected tank sized by mass balance" },
           { label: "Dispensing", detail: "Hygienic multi-tap access points" },
           { label: "Operation", detail: "Trained local operator with continuous water-quality monitoring" },
-          { label: "Review questions", detail: "Abstraction rights, competing water uses, permitting, affordability, and realistic demand. Each one is now part of the field program." },
+          { label: "Open questions", detail: "Abstraction rights, competing water uses, permitting, affordability, and realistic demand. Each one is now part of the field program." },
         ],
         caption: "Preliminary concept drawings. Water-quality testing and site assessment will set the final design.",
       },
       {
+        type: "list",
+        title: "Who is involved",
+        intro: "The project depends on engineers, institutions, and the community. These are the relationships in place today.",
+        items: [
+          "Rwanda Institute for Conservation Agriculture (RICA): Lake Mirayi water-quality testing. Our Technical Lead, Nadine Uwizeyimana, works at RICA.",
+          "CDOT Region 1 Hydraulics and Environmental staff: technical discussions on pump sizing, hydraulic failure modes, lake abstraction, and source-water protection.",
+          "University of Rochester Engineers Without Borders: agreed in November 2026 to support a desk-based technical phase in spring 2027.",
+          "Bugesera District: a Letter of Collaboration (October 2026) supporting our registration.",
+          "Rotary: the Rotary Club of Kigali Virunga committed to be host club, with the Rotary Club of Centennial, Colorado as international partner club.",
+          "Gashora community members and leaders: 53 workshop participants, plus four student Youth Ambassadors.",
+        ],
+      },
+      {
         type: "figures",
         title: "Two days of community workshops",
-        intro: "On 20–21 August 2026, Gashora Girls Academy hosted our water, sanitation, and hygiene workshops. 53 participants from Gashora Sector, community members and leaders, covered safe drinking water, waterborne disease, safe storage, sanitation, and environmental protection, and told us about their own water challenges. Separately, four Gashora Girls Academy students became our first Youth Ambassadors, to keep the work going at school after we left.",
+        intro: "On 20–21 August 2026, Gashora Girls Academy hosted our water, sanitation, and hygiene workshops. 53 participants from Gashora Sector covered safe drinking water, waterborne disease, safe storage, sanitation, and environmental protection, and told us about their own water challenges. Four Gashora Girls Academy students became our first Youth Ambassadors.",
         items: [
           { src: "/images/sq-ws-group.jpg", alt: "Workshop participants and the SAquaSolve team gathered for a group photo at Gashora Girls Academy", caption: "Participants and team, August 2026.", tag: "Event" },
           { src: "/images/sq-ws-activity.jpg", alt: "Participants standing and raising their hands during an interactive activity", caption: "An interactive session.", tag: "Event" },
@@ -100,39 +119,50 @@ export const projects: Project[] = [
         ],
       },
       {
+        type: "text",
+        title: "Building the organization",
+        body: [
+          "On 20 August 2026, SAquaSolve’s nine founding members held a general assembly in Kigali and elected me President and Legal Representative. In November 2026 we submitted our NGO registration application to the Rwanda Governance Board (RGB); it is pending.",
+          "Our current funding target is US$147,500, to validate, design, build, launch, and run the first utility through its first year. It replaces the provisional US$145,000 implementation budget in our October 2026 action plan.",
+        ],
+        figure: { src: "/images/saquasolve/founding-assembly.jpg", alt: "SAquaSolve Rwanda founding members at the general assembly in Kigali", caption: "Founding general assembly, Kigali, 20 August 2026.", tag: "Event", want: "Group photo from the founding general assembly (20 Aug 2026). Avoid showing any personal ID documents." },
+      },
+      {
         type: "contribution",
         team: [
           "Nadine Uwizeyimana and I co-led the workshop sessions; the team in Gashora handled logistics and facilitation.",
           "The field visits around Lake Mirayi were a team effort.",
-          "Practicing engineers reviewed the concept informally and shaped the design questions.",
+          "Practicing engineers discussed the concept informally and shaped the design questions.",
         ],
         me: [
-          "Founded the initiative and lead the organization as President and Legal Representative: strategy, governance, and its official relationships.",
+          "Founded the initiative and lead it as President and Legal Representative.",
           "Wrote the winning grant proposal and manage the budget.",
-          "Led the 32-page technical concept and pre-feasibility report.",
-          "Built the 2026–27 action plan and its $145,000 planning budget.",
-          "Lead fundraising and coordinate with Rotary clubs, government representatives, and water-sector organizations.",
+          "Directed the 32-page technical concept and pre-feasibility study.",
+          "Turned engineers’ questions into the ordered list of design questions above.",
+          "Lead fundraising toward the US$147,500 target and coordinate with Rotary, government, and water-sector partners.",
           "Set up the community workshops and the Youth Ambassador program.",
           "Designed and built saquasolverwanda.org.",
         ],
       },
       {
         type: "status",
-        title: "Milestones and next steps",
+        title: "Where it stands",
+        intro: "SAquaSolve is in engineering planning. Nothing has been built yet.",
         rows: [
-          { state: "done", text: "Won the $10,000 grant, held workshops with 53 participants, and launched the Youth Ambassador program with four students" },
-          { state: "done", text: "Completed the field assessment, preliminary system concept, and technical report" },
+          { state: "done", text: "Won the $10,000 grant, held workshops with 53 participants, and launched the Youth Ambassador program" },
+          { state: "done", text: "Completed the field assessment, preliminary system concept, and 32-page technical report" },
           { state: "done", text: "Founded the organization at its general assembly (20 August 2026)" },
-          { state: "done", text: "Registered as a nongovernmental organization with the Rwanda Governance Board (RGB)" },
-          { state: "done", text: "First water-quality testing of Lake Mirayi through the Rwanda Institute for Conservation Agriculture (RICA), with results received on 13 November 2026" },
-          { state: "underway", text: "Engineers Without Borders (EWB) support: after a 14 November 2026 meeting, the University of Rochester EWB club agreed to support the project. The proposed first phase is about eight weeks of desk-based work in spring 2027: reviewing evidence and technical gaps, screening treatment, power, and distribution options, early operations and cost modeling, and communication visuals" },
-          { state: "next", text: "Seasonal water-quality testing; one round of results is not enough to set the treatment design" },
-          { state: "next", text: "Engineering design, local approvals, and fundraising toward the planning budget" },
+          { state: "done", text: "First water-quality results for Lake Mirayi from RICA (November 2026)" },
+          { state: "underway", text: "NGO registration with the Rwanda Governance Board: application submitted November 2026, pending" },
+          { state: "underway", text: "Engineers Without Borders support: a proposed eight-week, desk-based phase in spring 2027 to review technical gaps, screen treatment, power, and distribution options, and build early operations and cost models" },
+          { state: "next", text: "Seasonal water-quality testing and a demand survey" },
+          { state: "next", text: "Site and hydraulic survey: elevations, pipe route and length, and candidate intake points" },
+          { state: "next", text: "Engineering design, local approvals, and fundraising toward the US$147,500 target" },
         ],
       },
       {
         type: "details",
-        title: "The 2026–27 plan by workstream",
+        title: "What comes next, by workstream",
         items: [
           { label: "Testing", detail: "Four rounds of lake sampling, lab testing, and seasonal monitoring" },
           { label: "Engineering", detail: "Hydraulic and intake design, treatment selection, solar and pumping design, storage and distribution, site planning, supplier quotes" },
@@ -145,7 +175,7 @@ export const projects: Project[] = [
       {
         type: "lesson",
         title: "What I learned",
-        body: "Designing in the right order matters more than designing fast. Each time I tried to pick a treatment technology early, the honest answer was “it depends on the water.” Building decision points into the plan made it slower, and much easier to defend to engineers, funders, and the district.",
+        body: "Designing in the right order matters more than designing fast. Each time I tried to pick a treatment technology early, the honest answer was “it depends on the water.” Building decision points into the plan made it slower, and much easier to defend to engineers, funders, and the district. It is also what drew me toward hydraulics: the questions I could not yet answer were about how water moves.",
       },
     ],
     documents: [
@@ -160,7 +190,7 @@ export const projects: Project[] = [
   {
     slug: "cdot-compass",
     title: "CDOT Compass",
-    kind: "A web tool that helps new staff find their way around the Colorado Department of Transportation.",
+    kind: "A React/TypeScript web prototype that helps new staff find their way around the Colorado Department of Transportation.",
     blurb: "As a new intern I kept asking what each division does and who to talk to, so I built the map I wished I had.",
     outcome: "Headquarters Division Winner for Outstanding AI Improvement, 2026 CDOT Innovations Challenge",
     dates: "Summer 2026",
@@ -279,6 +309,11 @@ export const projects: Project[] = [
         me: ["Structural CAD for the wing, tail, and fuselage", "FEA comparisons of wing and tail configurations", "Laser-cut prototypes", "The team’s social media"],
       },
       {
+        type: "text",
+        title: "Result",
+        body: ["Across 15+ design iterations, the team cut airframe weight by about 10%. My structural models, FEA comparisons, and prototypes were part of each of those iterations."],
+      },
+      {
         type: "figures",
         title: "Build and test",
         items: [
@@ -359,8 +394,8 @@ export const projects: Project[] = [
   {
     slug: "cdot-bridge-asset-management",
     title: "Bridge asset work at CDOT",
-    kind: "My engineering internship with the Colorado Department of Transportation’s Staff Bridge Branch.",
-    blurb: "Plan review, drafting, and bridge data for Colorado’s bridges, plus time in the field with inspectors.",
+    kind: "My Summer 2026 engineering internship in Bridge Asset Management, part of the Colorado Department of Transportation’s Staff Bridge Branch.",
+    blurb: "Plan and pay-item review for 16 Region II projects, SQL work on the SIMSA bridge database, and bridge rehabilitation linework in OpenRoads Designer.",
     outcome: "Reviewed plans and pay items for 16 Region II projects and logged each affected structure and treatment",
     dates: "Summer 2026",
     sort: 2026.07,
@@ -383,11 +418,12 @@ export const projects: Project[] = [
       },
       {
         type: "steps",
-        title: "What I did",
+        title: "What I contributed",
+        intro: "Four kinds of work, all feeding the same goal: records the Staff Bridge Branch can trust when it plans bridge work.",
         steps: [
           { label: "Drafting", title: "Bridge rehabilitation linework", body: "Drafted and revised plan-view sketches and overlay linework in OpenRoads Designer for Region II bridge rehabilitation, and managed files in ProjectWise." },
-          { label: "Plans", title: "Plan and pay-item review", body: "Reviewed plans and pay items for 16 Region II projects, logging each affected structure and its proposed treatment in a tracking dataset." },
-          { label: "Data", title: "SQL on the bridge database", body: "Wrote SQL queries in SQL Server Management Studio on the SIMSA bridge database and reconciled records against OnBase, OTIS, and project files." },
+          { label: "Plans", title: "Plan and pay-item review", body: "Reviewed plans and pay items for 16 Region II projects and logged each affected structure and its proposed treatment in a tracking dataset, so the asset team could see what work was planned on which bridge." },
+          { label: "Data", title: "SQL on the bridge database", body: "Wrote SQL queries in SQL Server Management Studio on the SIMSA bridge database and reconciled its records against OnBase, OTIS, and project files, flagging records that did not match between systems." },
           { label: "Field", title: "Inspections and clearances", body: "Supported bridge inspections and vertical-clearance measurements, and watched a 117-foot girder erection on the I-70 Floyd Hill project." },
         ],
       },
@@ -397,6 +433,14 @@ export const projects: Project[] = [
         items: [
           { src: "/images/cdot/floyd-hill.jpg", alt: "Girder erection on the I-70 Floyd Hill project", caption: "117-foot girder erection, I-70 Floyd Hill.", tag: "Fieldwork", want: "A photo you took at Floyd Hill or a clearance measurement (public site only, nothing confidential)." },
           { src: "/images/cdot-welcome-colorado.jpg", alt: "Sonia beside a Welcome to Colorful Colorado sign at CDOT headquarters", caption: "CDOT headquarters, Denver.", tag: "Fieldwork", pos: "60% 40%" },
+        ],
+      },
+      {
+        type: "text",
+        title: "From bridges to hydraulics",
+        body: [
+          "Bridges and water are closely linked. Many structures cross streams, and scour, drainage, and stream stability affect whether a bridge stays safe. At the same time, my SAquaSolve work in Rwanda raised hydraulics questions I could not yet answer, and CDOT Region 1 Hydraulics staff were generous with their time in discussing them.",
+          "That combination is why hydraulics is the area I most want to develop next, alongside the bridge and asset work I started here.",
         ],
       },
       {
@@ -525,6 +569,11 @@ export const projects: Project[] = [
           "After each change I re-ran the analysis, since smaller members change both the bridge’s self-weight and its stiffness. A change stayed only if every member still passed buckling and stress checks and the span still deflected less than 5 cm. The weight saving is measured against my first design.",
         ],
         figure: { src: "/images/truss/comparison.jpg", alt: "The three truss designs compared side by side", caption: "My three designs compared, with the one I developed further.", tag: "Simulation", fit: "contain", want: "The three designs side by side, or a table of weight and deflection for each." },
+      },
+      {
+        type: "text",
+        title: "Result",
+        body: ["My final design weighed 34% less in the model than my first design, with every member within its buckling and stress limits and maximum displacement under 5 cm."],
       },
       { type: "lesson", title: "What I learned", body: "Lightening one member changes the weight and stiffness of the whole structure, so every change has to be checked again against every limit." },
     ],

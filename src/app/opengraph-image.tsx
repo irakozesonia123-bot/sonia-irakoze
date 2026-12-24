@@ -16,7 +16,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 120, fontWeight: 800, lineHeight: 0.95, letterSpacing: -4 }}>Sonia Irakoze</div>
-          <div style={{ marginTop: 28, fontSize: 38, color: "#9c2259" }}>Mechanical Engineering · University of Rochester · Class of 2028</div>
+          <div style={{ marginTop: 28, fontSize: 38, color: "#9c2259" }}>Mechanical Engineering · University of Rochester · Class of 2029</div>
         </div>
       </div>
     ),

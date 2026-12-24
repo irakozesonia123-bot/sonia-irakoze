@@ -13,7 +13,7 @@ Each confirmed detail has one home. Other pages link to it instead of repeating 
 | AGR Sensors: 250+ chunks, Python checks for 212 entries, zero schema errors | Resume | Experience › AGR; CropSight case study | |
 | UWP: 100+ donors, $5K+, CRM cleanup, golf-tournament comms (from Lima, NY) | Resume | Experience › UWP | |
 | IT Center: promotion to Level 2 Training Coordinator, Jira, training new technicians | Resume | Experience › IT Center | Example day (one line) |
-| SAquaSolve: founding, governance, $10K grant, engineering direction, $145K planning budget, 53 participants, 4 Youth Ambassadors | Resume + Sonia | SAquaSolve case study | Homepage card, Experience › Leadership (link) |
+| SAquaSolve: founding, governance, $10K grant, engineering direction, US$147,500 funding target (Oct 2026 action plan: $145K), 53 participants, 4 Youth Ambassadors | Resume + Sonia | SAquaSolve case study | Homepage card, Experience › Leadership (link) |
 | For Ever Better steering committee (one of two students) | Resume | Experience › Leadership | |
 | NSBE Publications Chair, Chapter Senator | Resume | Experience › Leadership | About › Events (conventions) |
 | UniBooth (iZone Make It Happen **grant**), MarketBite (Best Entrepreneurial Vision) | Resume + Sonia | Their case studies | Experience › Leadership (UniBooth link), Recognition |
@@ -23,7 +23,7 @@ Each confirmed detail has one home. Other pages link to it instead of repeating 
 | Painting, sketching, design | Sonia | Beyond › Art collection | |
 | Cooking, films and shows, music, friends and family | Sonia (17 Nov 2026) | Outside work › A few favorites | |
 | Nyamirambo (Kigali), places stories | Sonia (17 Nov 2026) | About › Places | |
-| SAquaSolve: first RICA results (13 Nov 2026), registered with RGB (Sonia, 17 Nov 2026), EWB agreed support (14 Nov 2026) | Sonia + project documents | SAquaSolve › Milestones | |
+| SAquaSolve: first RICA results (13 Nov 2026), RGB NGO application submitted Nov 2026, pending, EWB agreed support (14 Nov 2026) | Sonia + project documents | SAquaSolve › Milestones | |
 | Rowing, Taekwondo, dance and Rwandan culture | Sonia (own words, 9 Nov 2026; Taekwondo confirmed 17 Nov 2026) | Outside work › Rowing, Taekwondo, and dance | |
 | Choir, deaconess, eagle reflection, Isaiah 40:31 | Sonia | Beyond › Singing and faith | |
 | Writing (EAC, QCEC); speaking (Gavel Club "Miss Creativity" 2022, TechGirls info session 2023, Heist pitch 2026) | Evidence + resume | Beyond › Writing and speaking | |

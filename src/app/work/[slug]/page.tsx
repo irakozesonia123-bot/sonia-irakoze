@@ -48,7 +48,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
         <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:items-start">
           <div>
             <p className="label">{p.area}</p>
-            <h1 className="mt-3 text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[0.98] tracking-[-0.03em]">{p.title}</h1>
+            <h1 className="mt-3 text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[0.98] tracking-[-0.03em] [overflow-wrap:anywhere]">{p.title}</h1>
             <p className="mt-4 max-w-[46ch] font-display text-xl font-medium leading-snug text-ink-2 sm:text-[1.4rem]">{p.kind}</p>
 
             <div className="mt-7 rounded-xl bg-rose-soft/70 px-5 py-4">

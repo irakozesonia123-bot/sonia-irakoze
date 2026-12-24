@@ -70,7 +70,7 @@ const jsonLd = {
       affiliation: { "@type": "CollegeOrUniversity", name: "University of Rochester", url: "https://www.rochester.edu" },
       alumniOf: [{ "@type": "HighSchool", name: "Gashora Girls Academy of Science and Technology" }],
       homeLocation: { "@type": "Place", name: "Rochester, New York" },
-      knowsAbout: ["Mechanical engineering", "Bridge asset management", "Water infrastructure", "Solar-powered water treatment", "Web development", "React", "SQL", "Python"],
+      knowsAbout: ["Mechanical engineering", "Bridge asset management", "Water infrastructure", "Transportation infrastructure", "Web development", "React", "SQL", "Python"],
       sameAs: [profile.links.linkedin, profile.links.github, profile.links.saquasolve],
     },
     { "@type": "WebSite", "@id": `${profile.siteUrl}/#website`, url: profile.siteUrl, name: profile.name, publisher: { "@id": `${profile.siteUrl}/#person` } },

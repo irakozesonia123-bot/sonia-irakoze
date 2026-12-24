@@ -30,6 +30,7 @@ export default function Home() {
             <p className="mt-5 inline-flex flex-wrap gap-x-2 rounded-full bg-surface/70 px-4 py-1.5 text-[0.98rem] font-semibold text-berry ring-1 ring-line">
               <span>{profile.program}</span><span aria-hidden>·</span><span>{profile.school}</span><span aria-hidden>·</span><span>{profile.classOf}</span>
             </p>
+            <p className="mt-5 max-w-[34ch] font-display text-[1.3rem] font-semibold leading-snug text-ink sm:text-[1.5rem]">{profile.headline}</p>
             <p className="mt-4 max-w-[54ch] text-[1.12rem] leading-relaxed text-ink-2">{profile.intro}</p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href="#work" className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-semibold text-bg transition-colors hover:bg-berry-strong">
