@@ -30,15 +30,14 @@ export const experience: Experience[] = [
     visibility: "public",
     current: false,
     preview: true,
-    roles: [{ title: "Data Research Intern", start: "Jan 2026", end: "Paused" }],
-    summary: "Structuring and validating the knowledge base behind an AI crop-disease diagnosis tool.",
+    roles: [{ title: "Data Research Intern", start: "Jan 2026", end: "Dec 2026" }],
+    summary: "Structured and validated the knowledge base behind an AI crop-disease diagnosis tool.",
     highlights: [
       "Audited 250+ source chunks from 22 agricultural reference books",
       "Wrote Python validation checks for 212 disease and pest entries, reaching zero schema errors",
     ],
     tools: ["Python", "JSON Schema", "Git", "rclone"],
     relatedProjects: ["cropsight-knowledge-base"],
-    needs: ["Exact pause date"],
   },
   {
     id: "it-center",

@@ -61,7 +61,7 @@ export const recognition: Recognition[] = [
     issuer: "University of Rochester",
     year: "2024",
     sort: 2024.03,
-    why: "The university’s top merit scholarship, offered to about 1% of the incoming class.",
+    why: "The University of Rochester’s premier scholarship program.",
     visibility: "public",
   },
   {
@@ -96,7 +96,7 @@ export const recognition: Recognition[] = [
   },
   {
     id: "izone",
-    title: "Make It Happen grant",
+    title: "Make It Happen Prize",
     issuer: "Barbara J. Burger iZone, University of Rochester",
     year: "2026",
     sort: 2026.02,

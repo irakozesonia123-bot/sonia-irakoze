@@ -16,7 +16,7 @@ Each confirmed detail has one home. Other pages link to it instead of repeating 
 | SAquaSolve: founding, governance, $10K grant, engineering direction, US$147,500 funding target (Oct 2026 action plan: $145K), 53 participants, 4 Youth Ambassadors | Resume + Sonia | SAquaSolve case study | Homepage card, Experience › Leadership (link) |
 | For Ever Better steering committee (one of two students) | Resume | Experience › Leadership | |
 | NSBE Publications Chair, Chapter Senator | Resume | Experience › Leadership | About › Events (conventions) |
-| UniBooth (iZone Make It Happen **grant**), MarketBite (Best Entrepreneurial Vision) | Resume + Sonia | Their case studies | Experience › Leadership (UniBooth link), Recognition |
+| UniBooth (iZone Make It Happen **Prize**), MarketBite (Best Entrepreneurial Vision) | Resume + Sonia | Their case studies | Experience › Leadership (UniBooth link), Recognition |
 | Aero Design, CubeSat, timber truss | Resume | Their case studies | Skills "See it in" links |
 | Fabrication (lathe, mill, 3D printing, laser cutting), design tools, languages | Resume | Experience › Skills, linked to example projects | |
 | Handler, Kearns Scholar, Dean's List (Fall 2024) | Resume | Experience › Education | Handler also in About › Recognition |
