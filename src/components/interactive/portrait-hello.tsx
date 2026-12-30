@@ -41,7 +41,7 @@ export function PortraitHello({ src, alt }: { src: string; alt: string }) {
         className="group relative block aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[2rem] bg-surface-2 ring-4 ring-surface"
         aria-label={`Show a greeting in another language. Now showing “${g.word}”, a ${g.lang} greeting.`}
       >
-        <Image src={src} alt={alt} fill priority sizes="(min-width: 768px) 368px, 320px" className="object-cover object-[50%_22%] transition-transform duration-700 group-hover:scale-[1.03]" />
+        <Image src={src} alt={alt} fill priority sizes="(min-width: 768px) 460px, 400px" className="object-cover object-[50%_22%] transition-transform duration-700 group-hover:scale-[1.03]" />
       </button>
       <svg viewBox="0 0 100 125" className="pointer-events-none absolute -inset-3 h-[calc(100%+1.5rem)] w-[calc(100%+1.5rem)]" preserveAspectRatio="none" aria-hidden>
         <path d="M4 121 L4 50 A46 46 0 0 1 96 50 L96 121 Z" fill="none" stroke="var(--rose)" strokeWidth="0.5" pathLength={1} className="frame-draw" vectorEffect="non-scaling-stroke" />
