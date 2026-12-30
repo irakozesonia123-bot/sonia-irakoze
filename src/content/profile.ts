@@ -21,7 +21,7 @@ export const profile = {
     resume: "/resume/Sonia_Irakoze_Resume.pdf",
     saquasolve: "https://www.saquasolverwanda.org",
   },
-  headshot: { src: "/images/portrait.jpg", alt: "Sonia Irakoze in a pink blazer, smiling" },
+  headshot: { src: "/images/portrait-large.jpg", alt: "Sonia Irakoze in a pink blazer, smiling" },
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sonia-irakoze.vercel.app",
   /** Other ordering of the name, used in structured data and search descriptions. */
   altName: "Irakoze Sonia",
