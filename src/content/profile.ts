@@ -44,7 +44,7 @@ export const education: Education[] = [
     start: "Aug 2024",
     end: "Expected 2029",
     notes: [
-      "Alan & Jane Handler Endowed Scholar",
+      "Alan & Jane Handler Endowed Scholar (awarded to about 1% of incoming class)",
       "Kearns Scholar, David T. Kearns Center",
       "Dean’s List, Fall 2024",
     ],
