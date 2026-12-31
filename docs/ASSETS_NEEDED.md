@@ -25,7 +25,6 @@ participants (especially minors) without consent.
 | Aero: laser-cut parts or prototype you built | Aero › How I worked | Close-up on the bench, your hands in frame if possible | `/images/aero/prototype.jpg` | 1 |
 | CubeSat: CAD of the frame parts you modeled | CubeSat cover | Isometric view of your parts, other parts faded or hidden | `/images/cubesat/frame-cad.jpg` | 1 |
 | CubeSat: vibration or thermal plot from your MATLAB work | CubeSat › My part | Plot with labeled axes and units | `/images/cubesat/simulation.jpg` (PNG fine) | 1 |
-| Truss: Dr.Frame screenshot of the final truss | Truss cover | Full 52 m span, member forces or deflected shape shown | `/images/truss/model.jpg` | 1 |
 | Truss: three designs compared | Truss › Approach | The three side by side, or a weight and deflection table | `/images/truss/comparison.jpg` | 1 |
 | Aero: team build or test-day photo | Aero › Build and test | Wide shot of the team with the aircraft | `/images/aero/team-build.jpg` | 2 |
 
@@ -33,8 +32,6 @@ participants (especially minors) without consent.
 
 | Asset | Placement | Preferred framing | File | Priority |
 |---|---|---|---|---|
-| A painting (+ title, year, medium) | Outside work › Art stack | Straight on, daylight, no glare, whole canvas | `/images/beyond/painting-1.jpg` | 1 |
-| A sketch (+ title, year, medium) | Outside work › Art stack | Scan or flat photo, whole page | `/images/beyond/sketch-1.jpg` | 2 |
 | Rowing | Outside work › Rowing | On the water, at the boathouse, or with your crew; landscape | `/images/beyond/rowing.jpg` | 2 |
 | Taekwondo | Outside work › Taekwondo | You at practice; landscape | `/images/beyond/taekwondo.jpg` | 2 |
 | Dance | Outside work › Dance | You dancing, ideally Rwandan dance or a cultural event; landscape | `/images/beyond/dance.jpg` | 2 |

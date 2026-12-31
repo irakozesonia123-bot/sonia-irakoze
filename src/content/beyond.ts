@@ -24,15 +24,6 @@ export type Artwork = Figure & { title: string; note: string; visibility: "publi
 /** The art collection: painting, sketching, and design. Slots stay off the live site. */
 export const artworks: Artwork[] = [
   {
-    title: "Blake Quarterly cover",
-    note: "Summer 2025 cover of Blake/An Illustrated Quarterly. The artwork is William Blake’s; the layout and type are mine.",
-    src: "/images/blake-cover.jpg",
-    alt: "Cover of Blake/An Illustrated Quarterly, Summer 2025, with a William Blake illustration",
-    fit: "contain",
-    tag: "My work",
-    visibility: "public",
-  },
-  {
     title: "Bald eagle",
     note: "Pencil first, then paint, all in one day. January 2025.",
     src: "/images/beyond/eagle-4.jpg",
@@ -55,6 +46,15 @@ export const artworks: Artwork[] = [
     note: "Painted outdoors, August 2025.",
     src: "/images/beyond/painting-2.jpg",
     alt: "Small painting of a blue waterfall on a picnic table, surrounded by brushes and paint tubes",
+    fit: "contain",
+    tag: "My work",
+    visibility: "public",
+  },
+  {
+    title: "Blake Quarterly cover",
+    note: "Summer 2025 cover of Blake/An Illustrated Quarterly. The artwork is William Blake’s; the layout and type are mine.",
+    src: "/images/blake-cover.jpg",
+    alt: "Cover of Blake/An Illustrated Quarterly, Summer 2025, with a William Blake illustration",
     fit: "contain",
     tag: "My work",
     visibility: "public",

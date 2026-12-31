@@ -25,7 +25,7 @@ export default function BeyondPage() {
     .map((a) => ({ key: a.src, title: a.title, note: a.note, node: <Fig fig={a} aspect="aspect-[4/5]" sizes="(min-width: 640px) 360px, 85vw" showCaption={false} /> }));
 
   return (
-    <>
+    <div className="overflow-x-clip">
       <header className="relative overflow-hidden border-b border-line bg-gradient-to-br from-rose-soft/70 via-lav/60 to-sky/70">
         <Bouquet className="pointer-events-none absolute right-8 top-4 hidden h-72 w-72 opacity-70 md:block" />
         <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-10 sm:px-8 sm:pb-20">
@@ -192,6 +192,6 @@ export default function BeyondPage() {
           })}
         </ol>
       </Section>
-    </>
+    </div>
   );
 }

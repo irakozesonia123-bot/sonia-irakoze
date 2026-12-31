@@ -737,6 +737,7 @@ export const projects: Project[] = [
     filters: ["Business & Operations", "Ventures & Community"],
     area: "Nonprofit · Fundraising and operations",
     tools: ["Donor outreach", "Corporate sponsorship", "CRM data", "Event communications", "Excel", "Canva"],
+    cover: { src: "/images/uwp/team.jpg", alt: "Sonia with Ugandan Water Project teammates in matching navy shirts", tag: "Event" },
     facts: [
       { value: "100+", label: "donors and corporate sponsors contacted" },
       { value: "$5K+", label: "raised with the team" },
@@ -765,7 +766,6 @@ export const projects: Project[] = [
         type: "figures",
         title: "Golf for clean water",
         items: [
-          { src: "/images/uwp/team.jpg", alt: "Sonia with Ugandan Water Project teammates in matching navy shirts", caption: "With the Ugandan Water Project team, summer 2025.", tag: "Event" },
           { src: "/images/uwp/golf-day.jpg", alt: "Sonia and a teammate in front of the Ugandan Water Project backdrop", caption: "At the golf tournament, July 2025.", tag: "Event" },
         ],
       },
