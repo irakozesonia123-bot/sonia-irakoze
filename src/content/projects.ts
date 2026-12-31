@@ -892,7 +892,7 @@ export const projects: Project[] = [
         "Measured flow velocity with an acoustic Doppler velocimeter, plus depth and sediment transport, in a lab flume",
         "Varied pump frequency and channel slope",
         "Compared the data to fluid-dynamics theory, using my first Python",
-      ], figure: { src: "/images/cert-techgirls-2023.jpg", alt: "TechGirls 2023 certificate of completion", caption: "TechGirls 2023 certificate of completion.", tag: "Award", fit: "contain" } },
+      ], figure: { src: "/images/techgirls-certificate-2023.jpg", alt: "TechGirls 2023 certificate of completion", caption: "TechGirls 2023 certificate of completion.", tag: "Award", fit: "contain" } },
     ],
   },
   {

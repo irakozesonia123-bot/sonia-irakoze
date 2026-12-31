@@ -71,7 +71,7 @@ export const recognition: Recognition[] = [
     year: "2023",
     sort: 2023.07,
     why: "One of three students selected from Rwanda, and 125 worldwide.",
-    figure: { src: "/images/cert-techgirls-2023.jpg", alt: "TechGirls 2023 certificate of completion", tag: "Award", fit: "contain" },
+    figure: { src: "/images/techgirls-certificate-2023.jpg", alt: "TechGirls 2023 certificate of completion", tag: "Award", fit: "contain" },
     visibility: "public",
   },
   {
