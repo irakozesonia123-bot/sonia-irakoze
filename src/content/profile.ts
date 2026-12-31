@@ -21,7 +21,7 @@ export const profile = {
   location: "Rochester, NY",
   origin: "Kigali, Rwanda",
   lookingFor:
-    "I’m open to full-time roles in engineering, technology, operations and social ventures, in Rwanda and beyond.",
+    "I’m open to all of it: full-time roles, internships, fellowships, research, partnerships, speaking and new ideas. Engineering, technology, operations or social ventures, in Rwanda or anywhere else.",
   email: "irakozesonia123@gmail.com",
   links: {
     github: "https://github.com/irakozesonia123-bot",

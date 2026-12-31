@@ -33,25 +33,52 @@ export const artworks: Artwork[] = [
     visibility: "public",
   },
   {
-    title: "A painting",
-    note: "Title, year, and medium.",
-    src: "/images/beyond/painting-1.jpg",
-    alt: "One of Sonia’s paintings",
+    title: "Bald eagle",
+    note: "Pencil first, then paint, all in one day. January 2025.",
+    src: "/images/beyond/eagle-4.jpg",
+    alt: "Painting of a bald eagle’s head in profile, with a white feathered head and golden beak",
     fit: "contain",
     tag: "My work",
-    want: "A photo of a painting, shot straight on in daylight.",
-    visibility: "slot",
+    visibility: "public",
   },
   {
-    title: "A sketch",
-    note: "Title, year, and medium.",
-    src: "/images/beyond/sketch-1.jpg",
-    alt: "One of Sonia’s sketches",
+    title: "A hand, the water, and a face below",
+    note: "Painted in November 2023.",
+    src: "/images/beyond/painting-1.jpg",
+    alt: "Sonia holding a large painting of a hand reaching toward blue water, with a red face beneath the surface",
     fit: "contain",
     tag: "My work",
-    want: "A scan or photo of a sketch.",
-    visibility: "slot",
+    visibility: "public",
   },
+  {
+    title: "Waterfall",
+    note: "Painted outdoors, August 2025.",
+    src: "/images/beyond/painting-2.jpg",
+    alt: "Small painting of a blue waterfall on a picnic table, surrounded by brushes and paint tubes",
+    fit: "contain",
+    tag: "My work",
+    visibility: "public",
+  },
+];
+
+/** The eagle painting, step by step. Shown beside the eagle reflection. */
+export const eagleSteps: Figure[] = [
+  { src: "/images/beyond/eagle-1.jpg", alt: "Pencil outline of an eagle’s head, with Sonia’s hand drawing the eye", caption: "First lines" },
+  { src: "/images/beyond/eagle-2.jpg", alt: "Pencil shading on the eagle’s eye and beak", caption: "Eye and beak" },
+  { src: "/images/beyond/eagle-3.jpg", alt: "The eagle’s head painted black, with a golden beak", caption: "Dark before light" },
+  { src: "/images/beyond/eagle-4.jpg", alt: "The finished eagle with a white feathered head", caption: "Finished" },
+];
+
+/** A small photo album. Add a photo to public/images/beyond and a line here. */
+export const album: Figure[] = [
+  { src: "/images/techgirls-badge.jpg", alt: "Sonia’s TechGirls 2023 name badge, with the word Rwanda", caption: "TechGirls, summer 2023." },
+  { src: "/images/eac-arusha-2023.jpg", alt: "Sonia in school uniform holding her certificate, on stage with East African leaders and another winner", caption: "The East African Community essay prize, Arusha, November 2023.", pos: "62% 50%" },
+  { src: "/images/beyond/lookout.jpg", alt: "Sonia looking over green plains through binoculars", caption: "The view from that same trip.", pos: "50% 35%" },
+  { src: "/images/beyond/graduation.jpg", alt: "Sonia from behind in a green graduation gown, arms wide open", caption: "Graduation, June 2024.", pos: "50% 30%" },
+  { src: "/images/beyond/snow.jpg", alt: "Sonia smiling in pink earmuffs in front of snowy trees", caption: "First winter in the U.S., December 2024.", pos: "50% 40%" },
+  { src: "/images/beyond/cape.jpg", alt: "Sonia from behind, holding open a blue cape with a yellow R in front of Rush Rhees Library", caption: "A cape and a campus, April 2025.", pos: "50% 45%" },
+  { src: "/images/beyond/painting-1-wip.jpg", alt: "Sonia leaning over a painting with a fine brush", caption: "Painting, November 2023.", pos: "50% 35%" },
+  { src: "/images/meliora-weekend-2025.jpg", alt: "Sonia holding a lit candle at an evening Meliora Weekend event", caption: "Meliora Weekend, September 2025.", pos: "50% 25%" },
 ];
 
 /** Rowing, Taekwondo, and dance: annotated photographs, each with Sonia’s own words. */

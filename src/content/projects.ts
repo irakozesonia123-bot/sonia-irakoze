@@ -261,7 +261,7 @@ export const projects: Project[] = [
           { label: "Process", detail: "AI-assisted coding with Claude" },
         ],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: what was hard about building Compass, and what did you change after colleagues tried it?" },
+      { type: "voice", title: "What got hard", body: ["I built Compass from the outside. It has no link to CDOT’s internal systems, so the hard part was making something useful from what I could gather and share myself.", "I kept the content simple, said clearly that it is a prototype, and kept adjusting it as colleagues told me what new staff actually look for."], want: "" },
       {
         type: "quote",
         quote: "Innovation doesn’t always require solving the biggest problem in the room. Sometimes it starts by noticing everyday friction, listening to people, and asking, ‘How can we make this better?’",
@@ -322,7 +322,7 @@ export const projects: Project[] = [
         team: ["The aircraft as a whole, its design iterations, and the weight reduction above."],
         me: ["Structural CAD for the wing, tail, and fuselage", "FEA comparisons of wing and tail configurations", "Laser-cut prototypes", "The team’s social media"],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: which wing or tail change fought back, and what did you change?" },
+      { type: "voice", title: "What got hard", body: ["Light and stiff pull against each other. Take material out of one rib and the load finds another path, so a lighter part can make its neighbor work harder.", "That is why I compared whole wing and tail options in FEA before we cut anything, and why each prototype sent me back to the model."], want: "" },
       {
         type: "text",
         title: "Result",
@@ -335,7 +335,7 @@ export const projects: Project[] = [
           { src: "/images/aero/team-build.jpg", alt: "The Aero Design team assembling the glider", caption: "Team build session.", tag: "Team work", want: "A team build or test-day photo." },
         ],
       },
-      { type: "voice", title: "What I learned", body: [], want: "One or two sentences on what Aero Design taught you." },
+      { type: "voice", title: "What I learned", body: ["A simulation tells me where to look. A laser-cut part tells me what I missed. I trust a design more once it has been through both."], want: "" },
     ],
     needs: [ "Wing CAD screenshot", "FEA plot", "Prototype photo", "Team build photo"],
   },
@@ -392,7 +392,7 @@ export const projects: Project[] = [
         ],
         figure: { src: "/images/marketbite-sustainability.jpg", alt: "MarketBite sustainability view with simulated counts of surplus food sold and still unsold", caption: "Sustainability view, with simulated results (team build).", tag: "Team work", fit: "contain" },
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: what was hard about that weekend, and what did the team change?" },
+      { type: "voice", title: "What got hard", body: ["A bigger number would have made an easier slide. We had one weekend and a simulation, and I wanted every environmental claim to survive a follow-up question.", "So I kept the two savings cases apart, checked each claim against its source, and wrote down what a real pilot would still need to measure."], want: "" },
       {
         type: "figures",
         title: "Pitch and award",
@@ -453,7 +453,7 @@ export const projects: Project[] = [
           { src: "/images/cdot-welcome-colorado.jpg", alt: "Sonia beside a Welcome to Colorful Colorado sign at CDOT headquarters", caption: "CDOT headquarters, Denver.", tag: "Fieldwork", pos: "60% 40%" },
         ],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: what was hard about the bridge data or drafting, and how did you handle it?" },
+      { type: "voice", title: "What got hard", body: ["When two systems disagree about a bridge, neither one tells you which is right. The mismatch is only the start of the work.", "I traced records through OnBase, OTIS and the project files, and flagged the ones that still didn’t match so someone with the full picture could decide."], want: "" },
       {
         type: "text",
         title: "Where bridges meet water",
@@ -465,6 +465,7 @@ export const projects: Project[] = [
         type: "text",
         title: "How I got here",
         body: ["In July 2023, as a TechGirls participant, I spent two days in this office on a job shadow. I remember quietly wishing I could come back. In May 2026 I did, with Greene Center internship funding from the University of Rochester."],
+        figure: { src: "/images/cdot/job-shadow-2023.jpg", alt: "Sonia from behind, walking in a CDOT safety vest and hard hat with a sun shade", caption: "The 2023 job shadow, in a borrowed CDOT vest.", tag: "Fieldwork", pos: "50% 30%" },
       },
       {
         type: "lesson",
@@ -514,7 +515,7 @@ export const projects: Project[] = [
         ],
         figure: { src: "/images/cropsight/validation-workflow.png", alt: "An anonymized example of Sonia’s validation workflow for the CropSight knowledge base", caption: "An anonymized example of my validation checks, shared with AGR’s approval.", tag: "My work", fit: "contain", want: "An approved, anonymized example of your validation workflow. No employer data, source-book content, or private code." },
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: what was hard about checking this data, and what did you change?" },
+      { type: "voice", title: "What got hard", body: ["The small mistakes hide best. A wrong page number or a misspelled scientific name looks perfectly normal when you are reading your hundredth entry.", "So I wrote checks that never get tired: schema, page ranges, image counts and scientific names, ready to run again every time the data changes."], want: "" },
       { type: "lesson", title: "What I learned", body: "Data quality is mostly careful, repeatable checking. Small validation scripts beat reading every record by eye, and they keep working as the dataset grows." },
     ],
     related: { experience: ["agr"] },
@@ -557,8 +558,8 @@ export const projects: Project[] = [
         ],
         figure: { src: "/images/cubesat/simulation.jpg", alt: "Vibration or thermal simulation result for the CubeSat frame", caption: "My MATLAB simulation of the frame under launch loads. What it showed.", tag: "Simulation", fit: "contain", want: "A vibration or thermal plot from your MATLAB work." },
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: a fit problem or simulation result that made you change a part." },
-      { type: "voice", title: "What I learned", body: [], want: "One or two sentences on what CubeSat has taught you." },
+      { type: "voice", title: "What got hard", body: ["The frame is everyone’s neighbor. A part can look right in my model and still be in the way of the avionics or the propulsion system.", "So part of my work happens in conversation, settling the fit with those teams before a part is final."], want: "" },
+      { type: "voice", title: "What I learned", body: ["A good structure starts with listening. The sooner I know what another team needs from the frame, the easier the part is to get right."], want: "" },
     ],
     needs: ["Frame CAD", "Simulation plot", "Which part of the frame is yours"],
   },
@@ -580,7 +581,7 @@ export const projects: Project[] = [
     filters: ["Engineering"],
     area: "Structures",
     tools: ["Dr.Frame", "Structural analysis"],
-    cover: { src: "/images/truss/model.jpg", alt: "Dr.Frame model of the optimized timber truss", caption: "My final truss in Dr.Frame.", tag: "My work", fit: "contain", want: "Dr.Frame screenshot of your final truss, ideally with member forces or the deflected shape." },
+    cover: { src: "/images/truss/hand-calcs.jpg", alt: "Handwritten truss calculations on graph paper, with force polygons", caption: "Working out a three-hinge truss by hand, October 2024.", tag: "My work", pos: "50% 25%" },
     facts: [
       { value: "52 m", label: "span" },
       { value: "3", label: "designs compared" },
@@ -608,7 +609,7 @@ export const projects: Project[] = [
         title: "Result",
         body: ["My final design weighed 34% less in the model than my first design, with every member within its buckling and stress limits and maximum displacement under 5 cm."],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: which limit kept stopping you, and what did you change?" },
+      { type: "voice", title: "What got hard", body: ["Every saving had a price. A smaller member made the bridge lighter, and it also moved closer to buckling and let the span bend more.", "There was no shortcut. I made a change, ran the whole analysis again, and kept it only if every limit still held."], want: "" },
       { type: "lesson", title: "What I learned", body: "Lightening one member changes the weight and stiffness of the whole structure, so every change has to be checked again against every limit." },
     ],
     needs: ["Dr.Frame screenshots", "Comparison table"],
@@ -701,7 +702,7 @@ export const projects: Project[] = [
           "Help prepare the library pilot proposal, from maintenance to cost recovery.",
         ],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: the hardest part of building UniBooth for you, and what you changed." },
+      { type: "voice", title: "What got hard", body: ["For me, the hardest questions came after the booth itself. Who refills the paper? Who fixes it? Who owns it once we graduate? Operations and finance are my side, so those questions were mine to work on.", "I helped turn them into a plan the library could read: a pilot, a daily checklist, clear roles, and a budget that covers its own costs first."], want: "" },
       {
         type: "status",
         title: "Where it stands",
@@ -749,6 +750,7 @@ export const projects: Project[] = [
           "The Ugandan Water Project brings clean water to communities in Uganda. Someone has to find the sponsors, keep the donor list right, and tell people why it matters. In summer 2025, that was my work.",
           "I came to it having already run water workshops in Gashora in 2023. This time I was on the side that keeps an organization funded.",
         ],
+        figure: { src: "/images/uwp/office.jpg", alt: "Office door with a round Ugandan Water Project sign", caption: "The office door, June 2025.", tag: "Event", pos: "50% 60%" },
       },
       {
         type: "steps",
@@ -763,7 +765,8 @@ export const projects: Project[] = [
         type: "figures",
         title: "Golf for clean water",
         items: [
-          { src: "/images/uwp/golf-tournament.jpg", alt: "Golf for Clean Water poster: a golfer kneeling beside a yellow water can, with the date July 28, 2025", caption: "Tournament graphic by the Ugandan Water Project.", tag: "Event", fit: "contain" },
+          { src: "/images/uwp/team.jpg", alt: "Sonia with Ugandan Water Project teammates in matching navy shirts", caption: "With the Ugandan Water Project team, summer 2025.", tag: "Event" },
+          { src: "/images/uwp/golf-day.jpg", alt: "Sonia and a teammate in front of the Ugandan Water Project backdrop", caption: "At the golf tournament, July 2025.", tag: "Event" },
         ],
       },
       {
@@ -776,16 +779,16 @@ export const projects: Project[] = [
         team: ["The organization’s staff run its fundraising, the tournament, and the water projects in Uganda.", "The $5K+ was raised together."],
         me: ["Contacted donors and corporate sponsors.", "Led outreach to possible partner organizations.", "Cleaned and organized donor records.", "Ran communications for the golf tournament."],
       },
-      { type: "voice", title: "What got hard", body: [], want: "Two or three sentences: what was hard about asking people for support, and what did you change?" },
+      { type: "voice", title: "What got hard", body: ["Asking a stranger for support takes nerve, and with more than 100 donors and companies to reach, it is easy to lose the thread.", "Good records gave me confidence. When I knew who we had contacted and how they had answered, the next call was easier to make."], want: "" },
       {
         type: "quote",
         quote: "Her work was consistently thorough, high-quality, and impactful.",
         cite: "Tanner Hoffman, Director of Program & Operations, Ugandan Water Project",
       },
-      { type: "voice", title: "What I learned", body: [], want: "One or two sentences: what this summer taught you that you now use at SAquaSolve." },
+      { type: "voice", title: "What I learned", body: ["People support work they can see and trust. Explain the need clearly, follow up, and keep good records. I use all three at SAquaSolve now."], want: "" },
     ],
     related: { projects: ["saquasolve-rwanda"], experience: ["uwp"] },
-    needs: ["A photo from the internship"],
+    needs: [],
   },
 
   /* ───────────── More projects ───────────── */
