@@ -30,7 +30,7 @@ export const experience: Experience[] = [
     visibility: "public",
     current: false,
     preview: true,
-    roles: [{ title: "Data Research Intern", start: "Jan 2026", end: "Dec 2026" }],
+    roles: [{ title: "Data Research Intern", start: "Jan 2026", end: "Dec 2026", note: "Paused since December 2026" }],
     summary: "Structured and validated the knowledge base behind an AI crop-disease diagnosis tool.",
     highlights: [
       "Audited 250+ source chunks from 22 agricultural reference books",
@@ -74,6 +74,7 @@ export const experience: Experience[] = [
       "Cleaned donor records and ran communications for the annual golf tournament",
     ],
     tools: ["CRM data", "Excel", "Canva"],
+    relatedProjects: ["ugandan-water-project"],
   },
   {
     id: "rcl",
@@ -124,9 +125,13 @@ export const experience: Experience[] = [
 export const leadership: Leadership[] = [
   { id: "saquasolve", org: "SAquaSolve Rwanda", role: "Founder; President & Legal Representative", how: "Founder", start: "2023", end: "Present", visibility: "public", detail: "Lead the organization’s strategy, governance, budget, fundraising, and community programs.", project: "saquasolve-rwanda" },
   { id: "foreverbetter", org: "For Ever Better: The Campaign for the University of Rochester", role: "Campaign Steering Committee Member; Student Alumni Ambassadors Campaign Chair", how: "Appointed", start: "Sep 2025", end: "Present", visibility: "public", detail: "One of two students selected for the university campaign’s steering committee." },
+  { id: "admissions", org: "University of Rochester Admissions", role: "Admissions Student Associate", how: "Campus role", start: "", end: "Present", visibility: "public", detail: "Student role with the undergraduate admissions office.", needs: ["Start date", "What the work involves, in Sonia's words"] },
   { id: "nsbe-pubs", org: "NSBE Region 1, Upstate Zone", role: "Publications Chair", how: "Elected", start: "May 2026", end: "Present", visibility: "public", detail: "Visual identity, a shared Canva design system for chapters, and promotion for zone conferences." },
   { id: "nsbe-senator", org: "NSBE, University of Rochester chapter", role: "Chapter Senator", how: "Elected", start: "Apr 2025", end: "Jun 2026", visibility: "public", detail: "Represented the chapter in national governance and at the 2026 convention." },
   { id: "unibooth", org: "UniBooth", role: "Co-founder, COO & CFO", how: "Co-founder", start: "Sep 2025", end: "Present", visibility: "public", detail: "Operations and financial planning for a student photo-booth startup.", project: "unibooth" },
+  { id: "it-lead", org: "University of Rochester IT Center", role: "Level 2 Training Coordinator (Student Lead)", how: "Campus role", start: "Jan 2026", end: "Dec 2026", visibility: "public", detail: "Trained and mentored new Level 1 student technicians on troubleshooting, ticket escalation, and service standards." },
+  { id: "rowing", org: "University of Rochester", role: "Varsity Women’s Rowing", how: "Member", start: "", end: "Present", visibility: "public", detail: "Joined as a novice, and still learning alongside a crew.", needs: ["Start date"] },
+  { id: "peer-advisor-lead", org: "Center for Advising Services, University of Rochester", role: "Peer Advisor", how: "Campus role", start: "", end: "Present", visibility: "public", detail: "Helping fellow students with academic planning and campus resources.", needs: ["Start date"] },
   { id: "techgirls-aac", org: "TechGirls Alumnae Advisory Council (U.S. Department of State)", role: "Core Council Member", how: "Selected", start: "2024", end: "2025", visibility: "public", detail: "Peer mentoring and alumnae events across 25+ countries." },
   { id: "saa", org: "Student Alumni Ambassadors, University of Rochester", role: "Ambassador", how: "Selected", start: "Mar 2025", end: "Present", visibility: "public", detail: "Alumni events including Meliora Weekend." },
   { id: "iso-mentor", org: "International Services Office, University of Rochester", role: "International Student Mentor", how: "Mentor", start: "Aug 2025", end: "Present", visibility: "public", detail: "One-on-one mentoring for new international students." },

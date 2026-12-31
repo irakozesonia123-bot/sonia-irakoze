@@ -7,7 +7,7 @@ import { featuredSlugs, publicProjects } from "@/content/projects";
 
 export const metadata: Metadata = pageMeta({
   title: "Projects",
-  description: "Projects by Sonia Irakoze: SAquaSolve Rwanda, CDOT Compass, Aero Design, MarketBite, bridge work at CDOT, CropSight, UR CubeSat, a timber truss bridge, UniBooth, and more.",
+  description: "Projects by Sonia Irakoze: SAquaSolve Rwanda, CDOT Compass, UniBooth, Aero Design, MarketBite, bridge work at CDOT, the Ugandan Water Project, CropSight, UR CubeSat, and more.",
   path: "/work",
 });
 
@@ -20,7 +20,7 @@ export default function WorkPage() {
     <>
       <PageHeader
         title="Projects"
-        intro="Engineering, software, and ventures I’ve worked on."
+        intro="Engineering, software, business, and community work."
       />
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-8">
         <WorkFilters

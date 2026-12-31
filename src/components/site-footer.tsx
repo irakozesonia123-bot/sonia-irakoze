@@ -15,7 +15,7 @@ export function SiteFooter() {
           <li><a className="ulink" href={`mailto:${profile.email}`}>Email</a></li>
           <li><a className="ulink" href={profile.links.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a className="ulink" href={profile.links.github} target="_blank" rel="noopener">GitHub</a></li>
-          <li><a className="ulink" href={profile.links.resume} target="_blank" rel="noopener">Resume (PDF)</a></li>
+          <li><a className="ulink" href={profile.links.resume} target="_blank" rel="noopener">Résumé (PDF)</a></li>
           <li><Link className="ulink" href="/about">About</Link></li>
         </ul>
       </div>

@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import type { Figure, StoryBlock } from "@/content/types";
 import Image from "next/image";
-import { Fig, hasFile, willRender } from "../figure";
+import { Fig, hasFile, showSlots, willRender } from "../figure";
 import { CompareSlider } from "../interactive/compare-slider";
 import { ScreenTour } from "../interactive/screen-tour";
 
@@ -170,6 +170,21 @@ export function Story({ blocks }: { blocks: StoryBlock[] }) {
                 <p className="font-display text-[1.6rem] font-medium leading-snug sm:text-[1.9rem]">“{b.quote}”</p>
                 <footer className="label mt-4">{b.cite}</footer>
               </blockquote>
+            );
+          case "voice":
+            if (!b.body.length && !showSlots) return null;
+            return (
+              <section key={i} aria-labelledby={`voice-${i}`}>
+                <H id={`voice-${i}`}>{b.title}</H>
+                {b.body.length > 0 ? (
+                  <div className="mt-4 max-w-[68ch] space-y-4 text-[1.06rem] leading-relaxed text-ink-2">{b.body.map((p) => <p key={p}>{p}</p>)}</div>
+                ) : (
+                  <div className="mt-4 max-w-[68ch] rounded-xl border-2 border-dashed border-rose/60 bg-rose-soft/50 p-5">
+                    <p className="label !text-rose-ink">Your words go here · hidden on the live site</p>
+                    <p className="mt-1">{b.want}</p>
+                  </div>
+                )}
+              </section>
             );
           case "lesson":
             return (

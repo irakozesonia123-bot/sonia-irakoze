@@ -51,6 +51,10 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
             <h1 className="mt-3 text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[0.98] tracking-[-0.03em] [overflow-wrap:anywhere]">{p.title}</h1>
             <p className="mt-4 max-w-[46ch] font-display text-xl font-medium leading-snug text-ink-2 sm:text-[1.4rem]">{p.kind}</p>
 
+            {p.companion && (
+              <p className="mt-4 text-ink-2">{p.companion.text} <Link href={p.companion.href} className="ulink font-semibold text-ink">{p.companion.label}</Link></p>
+            )}
+
             <div className="mt-7 rounded-xl bg-rose-soft/70 px-5 py-4">
               <p className="label !text-rose-ink">Key outcome</p>
               <p className="mt-1 text-[1.08rem] font-semibold leading-snug">{p.outcome}</p>

@@ -87,7 +87,7 @@ export const music = {
 
 /** Words: writing and speaking. Leave `reading` empty until you choose what to share. */
 export const words = {
-  writing: "Essays took me further than I expected. One brought me to Arusha for the East African Community essay prize; another earned a Silver Award in the Queen’s Commonwealth Essay Competition. These days, most of my writing is grant proposals and technical reports.",
+  writing: "Essays took me further than I expected. One brought me to Arusha for the East African Community essay prize; another earned a Gold Award in the Queen’s Commonwealth Essay Competition. These days, most of my writing is grant proposals and technical reports.",
   speaking: [
     { when: "2022", text: "Named “Miss Creativity” for the most creative speech at an inter-club competition, with the Gashora Girls Academy Gavel Club." },
     { when: "2023", text: "Gave the TechGirls information session at Gashora Girls Academy, two months after the exchange." },

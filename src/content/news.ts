@@ -69,7 +69,7 @@ export const news: NewsItem[] = [
     href: "https://ugandanwaterproject.com/2026/11/july-2025/",
     action: "Read newsletter",
     featured: true,
-    related: { experience: ["uwp"] },
+    related: { experience: ["uwp"], projects: ["ugandan-water-project"] },
   },
   {
     id: "ur-admissions-profile",
@@ -82,6 +82,7 @@ export const news: NewsItem[] = [
     href: "https://admissions.rochester.edu/our-students/",
     action: "View profile",
     featured: true,
+    related: { leadership: ["admissions"] },
   },
   {
     id: "cdot-stac-nov-2026",

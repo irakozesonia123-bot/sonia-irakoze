@@ -30,7 +30,7 @@ export type Figure = {
   want?: string;
 };
 
-export type WorkFilter = "Engineering" | "Software & Data" | "Ventures & Community";
+export type WorkFilter = "Engineering" | "Software & Data" | "Business & Operations" | "Ventures & Community";
 
 /** Case-study building blocks. Each project composes its own page from these. */
 export type StoryBlock =
@@ -42,6 +42,8 @@ export type StoryBlock =
   | { type: "compare"; title: string; intro?: string; before: Figure & { label: string }; after: Figure & { label: string } }
   | { type: "status"; title: string; intro?: string; rows: { state: "done" | "underway" | "next"; text: string }[] }
   | { type: "quote"; quote: string; cite: string }
+  /** Sonia's own words. Empty = a writing slot on preview builds, nothing on the live site. */
+  | { type: "voice"; title: string; body: string[]; want: string }
   /** Step-through of real screenshots of a prototype */
   | { type: "tour"; title: string; intro?: string[]; steps: (Figure & { label: string; body: string })[] }
   | { type: "lesson"; title: string; body: string }
@@ -70,6 +72,8 @@ export type Project = {
   area: string;
   tools: string[];
   cover?: Figure;
+  /** The other half of the same piece of work, linked under the introduction */
+  companion?: { text: string; href: string; label: string };
   /** Optional key figures under the header (plain type, no cards) */
   facts?: { value: string; label: string }[];
   links: LinkRef[];
@@ -105,7 +109,7 @@ export type Leadership = {
   id: string;
   org: string;
   role: string;
-  how: "Elected" | "Appointed" | "Selected" | "Founder" | "Co-founder" | "Mentor" | "Volunteer" | "Member";
+  how: "Elected" | "Appointed" | "Selected" | "Founder" | "Co-founder" | "Mentor" | "Volunteer" | "Member" | "Campus role";
   start: string;
   end: string;
   detail: string;
