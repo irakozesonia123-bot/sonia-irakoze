@@ -808,7 +808,7 @@ export const projects: Project[] = [
     filters: ["Software & Data", "Ventures & Community"],
     area: "Web",
     tools: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Sanity", "Resend", "Stripe", "Vercel"],
-    cover: { src: "/images/saquasolve-site-about.jpg", alt: "SAquaSolve Rwanda website About page", tag: "Screenshot", fit: "contain" },
+    cover: { src: "/images/saquasolve-site-home.jpg", alt: "SAquaSolve Rwanda homepage: Living Near Water Should Mean Safe Schools and Homes, over a child standing in a lake", tag: "Screenshot", pos: "50% 0%" },
     links: [{ label: "Live site", href: "https://www.saquasolverwanda.org" }],
     story: [
       { type: "text", title: "Why", body: ["SAquaSolve needed a credible home for partners, funders, and residents that explains a project in progress without overstating it, and lets people get in touch or give. A website for a real organization is mostly content decisions; the code was the easier part."], figure: { src: "/images/saquasolve-site-programs.jpg", alt: "SAquaSolve website What We Do page", caption: "Program areas page.", tag: "Screenshot", fit: "contain" } },
