@@ -2,13 +2,13 @@
 
 import { useState, useSyncExternalStore, type ReactNode } from "react";
 
-const FILTERS = ["All", "Engineering", "Software & Data", "Ventures & Community"] as const;
+const FILTERS = ["All", "Engineering", "Software & Data", "Business & Operations", "Ventures & Community"] as const;
 type F = (typeof FILTERS)[number];
 type Item = { id: string; filters: string[]; node: ReactNode };
 
 const noop = () => () => {};
 
-/** One collection, four filters. Cards are rendered on the server and passed in. */
+/** One collection, five filters. Cards are rendered on the server and passed in. */
 export function WorkFilters({ main, more }: { main: Item[]; more: Item[] }) {
   const fromUrl = useSyncExternalStore(noop, () => new URLSearchParams(window.location.search).get("filter"), () => null);
   const [picked, setPicked] = useState<F | null>(null);

@@ -39,7 +39,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
       ...publicProjects.map((p) => ({ id: `w-${p.slug}`, label: p.title, group: "Projects", hint: p.dates, icon: "file" as const, keywords: `${p.area} ${p.tools.join(" ")}`, run: go(`/work/${p.slug}`) })),
       { id: "a-random", label: "Show me something unexpected", group: "Ask", icon: "shuffle", keywords: "random surprise", run: () => { const p = more[Math.floor(Math.random() * more.length)]; router.push(`/work/${p.slug}`); } },
       { id: "a-email", label: "Copy email address", group: "Contact", hint: profile.email, icon: "mail", keepOpen: true, keywords: "contact sonia", run: () => { navigator.clipboard?.writeText(profile.email).then(() => setNote("Email copied.")).catch(() => setNote(profile.email)); } },
-      { id: "a-resume", label: "Open resume (PDF)", group: "Contact", icon: "file", run: ext(profile.links.resume) },
+      { id: "a-resume", label: "Open résumé (PDF)", group: "Contact", icon: "file", keywords: "resume cv", run: ext(profile.links.resume) },
       { id: "a-linkedin", label: "LinkedIn", group: "Contact", icon: "link", run: ext(profile.links.linkedin) },
       { id: "a-github", label: "GitHub", group: "Contact", icon: "link", run: ext(profile.links.github) },
       {

@@ -69,7 +69,7 @@ export function SiteHeader() {
             <AccessibilityButton />
             <ThemeToggle />
             <a href={profile.links.resume} target="_blank" rel="noopener" className="resume-desktop ml-1 hidden whitespace-nowrap rounded-full bg-ink px-4 py-1.5 text-sm font-semibold text-bg transition-colors hover:bg-berry-strong sm:block">
-              Resume
+              Résumé
             </a>
             <button
               type="button"
@@ -101,7 +101,7 @@ export function SiteHeader() {
               ))}
             </ul>
             <a href={profile.links.resume} target="_blank" rel="noopener" className="mt-4 block rounded-full bg-ink py-3 text-center font-semibold text-bg">
-              Resume (PDF)
+              Résumé (PDF)
             </a>
           </nav>
         )}

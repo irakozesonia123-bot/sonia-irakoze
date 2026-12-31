@@ -26,6 +26,7 @@ export default function Home() {
         <div className="relative mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] items-center gap-12 px-5 pb-16 pt-12 sm:px-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] md:gap-14 md:pb-24 md:pt-16">
           <div className="rise">
             <Sprig />
+            <p className="mt-3 font-semibold text-berry">{profile.tagline}</p>
             <NameMark first="Sonia" last="Irakoze" />
             <p className="mt-5 inline-flex flex-wrap gap-x-2 rounded-full bg-surface/70 px-4 py-1.5 text-[0.98rem] font-semibold text-berry ring-1 ring-line">
               <span>{profile.program}</span><span aria-hidden>·</span><span>{profile.school}</span><span aria-hidden>·</span><span>{profile.classOf}</span>
@@ -34,19 +35,29 @@ export default function Home() {
             <p className="mt-4 max-w-[54ch] text-[1.12rem] leading-relaxed text-ink-2">{profile.intro}</p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href="#work" className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-semibold text-bg transition-colors hover:bg-berry-strong">
-                Explore my projects <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden />
+                See what I’ve built <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden />
               </Link>
               <a href={profile.links.resume} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/70 px-6 py-3 font-semibold transition-colors hover:border-ink">
-                <FileText className="h-4 w-4" aria-hidden /> Resume
+                <FileText className="h-4 w-4" aria-hidden /> Résumé
               </a>
             </div>
           </div>
           <PortraitHello src={profile.headshot.src} alt={profile.headshot.alt} />
+          <ul className="grid grid-cols-[minmax(0,1fr)] gap-x-8 gap-y-5 border-t border-line-strong/60 pt-7 sm:grid-cols-2 md:col-span-2 lg:grid-cols-4">
+            {profile.strengths.map((s) => (
+              <li key={s.lead}>
+                <Link href={s.href} className="group block">
+                  <span className="font-display text-lg font-bold leading-snug group-hover:text-berry">{s.lead}</span>
+                  <span className="mt-1 block text-[0.98rem] leading-snug text-ink-2">{s.text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
       {/* 2. Selected work */}
-      <Section id="work" title="Selected projects" action={{ href: "/work", label: "All projects" }}>
+      <Section id="work" title="Things I’ve built, and why" action={{ href: "/work", label: "All projects" }}>
         {lead && <ProjectCard p={lead} size="lg" />}
         <ul className="mt-16 grid grid-cols-[minmax(0,1fr)] gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
           {others.map((p) => <li key={p.slug}><ProjectCard p={p} /></li>)}
@@ -54,7 +65,7 @@ export default function Home() {
       </Section>
 
       {/* 3. Experience preview */}
-      <Section id="experience" title="Experience" action={{ href: "/experience", label: "Full experience" }} tone="sky">
+      <Section id="experience" title="Where I’ve worked" action={{ href: "/experience", label: "Full experience" }} tone="sky">
         <ul className="divide-y divide-line-strong/60 border-y border-line-strong/60">
           {roles.map((e) => (
             <li key={e.id}>
@@ -104,7 +115,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)] gap-12 px-5 py-20 sm:px-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
           <div>
             <Sprig />
-            <h2 id="contact-title" className="mt-3 text-[2rem] font-semibold leading-[1.05] sm:text-[2.6rem]">Get in touch</h2>
+            <h2 id="contact-title" className="mt-3 text-[2rem] font-semibold leading-[1.05] sm:text-[2.6rem]">Have a problem worth solving?</h2>
             <p className="mt-5 max-w-[46ch] text-[1.1rem] leading-relaxed text-ink-2">{profile.lookingFor} Email reaches me fastest.</p>
           </div>
           <div>
@@ -122,7 +133,7 @@ export default function Home() {
             <li>
               <a href={profile.links.resume} target="_blank" rel="noopener" className="group flex items-center justify-between gap-3 py-5">
                 <span>
-                  <span className="label block">Resume</span>
+                  <span className="label block">Résumé</span>
                   <span className="mt-1 block font-display text-xl font-bold group-hover:text-berry">Download PDF</span>
                 </span>
                 <ArrowUpRight className="h-5 w-5 text-ink-3 group-hover:text-berry" aria-hidden />

@@ -20,7 +20,7 @@ export default function ExperiencePage() {
   return (
     <>
       <PageHeader title="Experience" intro="Internships, campus jobs, and leadership roles.">
-        <a href={profile.links.resume} target="_blank" rel="noopener" className="ulink mt-6 inline-block font-semibold">Download my resume (PDF)</a>
+        <a href={profile.links.resume} target="_blank" rel="noopener" className="ulink mt-6 inline-block font-semibold">Download my résumé (PDF)</a>
         <OnThisPage items={[["#work-history", "Internships and jobs"], ["#leadership", "Leadership"], ["#education", "Education"], ["#skills", "Skills"]]} className="mt-6" />
       </PageHeader>
 

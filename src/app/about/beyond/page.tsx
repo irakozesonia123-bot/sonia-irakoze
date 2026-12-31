@@ -7,7 +7,7 @@ import { Fig, hasFile, showSlots, willRender } from "@/components/figure";
 import { Bouquet, Feather, Flower, Sprig } from "@/components/decor";
 import { ArtStack } from "@/components/interactive/art-stack";
 import { EagleReveal } from "@/components/interactive/eagle-reveal";
-import { artworks, day, eagle, favorites, movement, music, service, words } from "@/content/beyond";
+import { album, artworks, day, eagle, eagleSteps, favorites, movement, music, service, words } from "@/content/beyond";
 
 export const metadata: Metadata = pageMeta({
   title: "Outside work",
@@ -25,7 +25,7 @@ export default function BeyondPage() {
     .map((a) => ({ key: a.src, title: a.title, note: a.note, node: <Fig fig={a} aspect="aspect-[4/5]" sizes="(min-width: 640px) 360px, 85vw" showCaption={false} /> }));
 
   return (
-    <>
+    <div className="overflow-x-clip">
       <header className="relative overflow-hidden border-b border-line bg-gradient-to-br from-rose-soft/70 via-lav/60 to-sky/70">
         <Bouquet className="pointer-events-none absolute right-8 top-4 hidden h-72 w-72 opacity-70 md:block" />
         <div className="relative mx-auto max-w-6xl px-5 pb-14 pt-10 sm:px-8 sm:pb-20">
@@ -38,7 +38,7 @@ export default function BeyondPage() {
           <p className="mt-5 max-w-[54ch] text-[1.12rem] text-ink-2">
             What I do outside class and work.
           </p>
-          <OnThisPage items={[["#art", "Art"], ["#movement", "Rowing, Taekwondo, and dance"], ["#faith", "Music and faith"], ["#words", "Writing"], ["#service", "Service"], ["#favorites", "A few favorites"], ["#day", "A day with me"]]} />
+          <OnThisPage items={[["#art", "Art"], ["#movement", "Rowing, Taekwondo, and dance"], ["#faith", "Music and faith"], ["#words", "Writing"], ["#service", "Service"], ["#favorites", "A few favorites"], ["#album", "In pictures"], ["#day", "A day with me"]]} />
         </div>
       </header>
 
@@ -91,6 +91,11 @@ export default function BeyondPage() {
             <figcaption className="label mt-4">{eagle.verse.cite} ({eagle.verse.translation})</figcaption>
           </figure>
         </div>
+        <ol className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label="The eagle painting, step by step">
+          {eagleSteps.map((f, k) => (
+            <li key={f.src}><Fig fig={{ ...f, caption: `${k + 1}. ${f.caption}` }} aspect="aspect-[3/4]" sizes="(min-width: 640px) 270px, 45vw" /></li>
+          ))}
+        </ol>
         {willRender(music.figure) && <Fig fig={music.figure} aspect="aspect-[16/9]" sizes="(min-width: 768px) 720px, 100vw" className="mt-12 max-w-3xl" />}
       </Section>
 
@@ -160,6 +165,15 @@ export default function BeyondPage() {
         </ul>
       </Section>
 
+      {/* A small album */}
+      <Section id="album" title="In pictures" tone="warm">
+        <ul className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+          {album.map((f) => (
+            <li key={f.src}><Fig fig={f} aspect="aspect-[4/5]" sizes="(min-width: 1024px) 270px, 45vw" /></li>
+          ))}
+        </ul>
+      </Section>
+
       {/* An example day */}
       <Section id="day" title="A day with me" intro="An example day, not a fixed routine. Most days hold some of each." tone="sky">
         <ol className="relative grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -178,6 +192,6 @@ export default function BeyondPage() {
           })}
         </ol>
       </Section>
-    </>
+    </div>
   );
 }
